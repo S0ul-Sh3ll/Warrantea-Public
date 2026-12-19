@@ -14,6 +14,8 @@ Scan a receipt and Warrantea fills in the store, date, total and warranty. It co
 ![Price](https://img.shields.io/badge/price-free-22834a)
 ![Made with Jetpack Compose](https://img.shields.io/badge/made_with-Jetpack_Compose-4285f4?logo=jetpackcompose&logoColor=white)
 
+<a href="https://play.google.com/store/apps/details?id=com.s0ulsh3ll.warrantea"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
+
 <img src="docs/screenshots/home.png" width="23%" alt="Home: total under warranty and deadlines ending first">&nbsp;
 <img src="docs/screenshots/review.png" width="23%" alt="A receipt read automatically">&nbsp;
 <img src="docs/screenshots/review2.png" width="23%" alt="Return window and warranty found on the receipt">&nbsp;
